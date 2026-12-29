@@ -12,6 +12,7 @@
 const word = decodeURIComponent(location.pathname).replaceAll("/", "").toLowerCase();
 if (word === "никто") location.replace("/img/location.png");
 if (word === "откин") location.replace("/unknown/");
+if (word === "12345" || word === "54321") location.replace("/russian/");
 </script>
 </head>
 <body>
