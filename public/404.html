@@ -9,7 +9,9 @@
   a { color: #ececec; }
 </style>
 <script>
-if (decodeURIComponent(location.pathname).replaceAll("/", "").toLowerCase() === "никто") location.replace("/unknown/");
+const word = decodeURIComponent(location.pathname).replaceAll("/", "").toLowerCase();
+if (word === "никто") location.replace("/img/location.png");
+if (word === "откин") location.replace("/unknown/");
 </script>
 </head>
 <body>
